@@ -1,0 +1,45 @@
+# 编译产物
+*.exe
+*.pdb
+*.obj
+/bin/
+/obj/
+/.tmpbuild/
+
+# 用户数据（运行时生成，不入库）
+/data/
+QuickSnip.*.json
+QuickSnip.*.json.*
+QuickSnip.version
+clips/
+QuickSnip.sites.favicons/
+backups/
+test.json
+*.bak
+*.bak1
+*.bak2
+*.bak-*
+*.bak-premigrate
+*.broken-*
+*.corrupt-*
+*.restore-*
+*.before-restore-*
+*.migrated
+
+# 日志与临时文件
+*.log
+*.dmp
+*.out
+*.err
+*.tmp
+
+# 打包 / 生成物
+*.zip
+/dist/
+/docx/
+/wx/out/
+/screenshots/visual-regression/
+
+# 系统
+Thumbs.db
+desktop.ini
